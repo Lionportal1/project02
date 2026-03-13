@@ -1,4 +1,4 @@
-﻿# Chronicles of Civilization Early Access Milestone Document
+# Chronicles of Civilization Early Access Milestone Document
 
 ## 1. Document Intent
 
@@ -15,8 +15,8 @@ This document translates `Chronicles_of_Civilization_GDD.pdf` into a full intern
 ### Locked Assumptions
 - Staffing model: pure solo developer
 - Capacity model: part-time solo development
-- Engine: not yet selected; Phase 1 ends with a hard engine decision
-- Recommended engine tie-breaker: choose Unity if the Phase 1 spike produces no clear winner, because the GDD currently favors Unity for seamless zoom, LOD, and streaming support
+- Engine: Godot 4.6.1 stable selected at the Phase 1 decision gate
+- Engine fallback rule: Unity only re-enters consideration if a critical Godot blocker formally reopens the Phase 1 decision
 - EA target: Windows-first build
 - EA content scope: fully playable Stone Age and Medieval eras
 - EA gameplay scope: full core loop, sandbox-only onboarding, mixed placeholder/final art, full release operations through launch

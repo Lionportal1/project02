@@ -1,0 +1,28 @@
+{
+  "buildings": [
+    {
+      "id": "camp",
+      "name": "Camp Hub",
+      "color": "#d97706",
+      "housing": 2,
+      "production": 3,
+      "upkeep": 1
+    },
+    {
+      "id": "hut",
+      "name": "Family Hut",
+      "color": "#4d7c0f",
+      "housing": 4,
+      "production": 2,
+      "upkeep": 1
+    },
+    {
+      "id": "granary",
+      "name": "Granary",
+      "color": "#2563eb",
+      "housing": 0,
+      "production": 5,
+      "upkeep": 2
+    }
+  ]
+}

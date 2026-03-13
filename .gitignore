@@ -1,5 +1,5 @@
-﻿# Engine-agnostic project baseline
-# Engine-specific ignore rules will be added after Phase 1 engine selection.
+# Project baseline
+# Godot 4.6.1 was selected in Phase 1. Track project files, ignore generated cache and outputs.
 
 # Build outputs
 Builds/*
@@ -39,3 +39,6 @@ node_modules/
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Godot-generated project cache
+.godot/
