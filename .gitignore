@@ -1,0 +1,41 @@
+﻿# Engine-agnostic project baseline
+# Engine-specific ignore rules will be added after Phase 1 engine selection.
+
+# Build outputs
+Builds/*
+!Builds/.gitkeep
+
+# Common packaged or compiled artifacts
+*.exe
+*.apk
+*.ipa
+*.app
+*.dll
+*.dylib
+*.so
+*.pdb
+
+# Logs, caches, and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+*.pid
+
+# Python / Node utility artifacts
+__pycache__/
+*.pyc
+node_modules/
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# OS metadata
+.DS_Store
+Thumbs.db
